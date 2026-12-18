@@ -1,0 +1,27 @@
+SITE DE CASAMENTO — KARLA & IBSON
+
+COMO PUBLICAR NO NETLIFY
+1. Extraia o ZIP.
+2. Entre em https://app.netlify.com/drop
+3. Envie a pasta casamento-karla-ibson (ou arraste os arquivos dela para a área de envio).
+4. O Netlify publicará o site e fornecerá um endereço.
+
+IMPORTANTE SOBRE O PIX
+- O site monta um BR Code PIX estático com valor definido para a chave informada.
+- O QR Code é gerado no navegador usando uma biblioteca externa (QRCode.js via CDN), portanto o visitante precisa de internet.
+- A chave foi inserida como 62984346717; titular e cidade foram preenchidos conforme as informações fornecidas.
+- Não há integração com banco, gateway ou webhook. O site NÃO confirma pagamentos automaticamente. Os convidados devem conferir o recebedor e o valor no app bancário antes de pagar.
+- A chave PIX deve ser validada pela titular com um teste real antes de divulgar o endereço do site. Se a chave não for válida ou o cadastro do recebedor estiver diferente, atualize script.js.
+- O botão de WhatsApp abre uma mensagem pré-preenchida para o número informado. A mensagem só é enviada quando a pessoa toca em enviar.
+- Mensagens não são salvas no site; chegam pelo WhatsApp.
+
+ENDEREÇOS / CONTATOS
+Cartório: Avenida Rio Verde, Quadra 24, Lotes 06/07/08, S/Nº, Vila Rosa, Aparecida de Goiânia – GO.
+WhatsApp informado: +55 62 8434-6717.
+
+As fotos incluídas são as enviadas nesta conversa. A página usa Google Fonts e QRCode.js por CDN.
+
+AVISO SOBRE A PRESENÇA NA CERIMÔNIA
+- O cartório tem espaço limitado: aproximadamente 8 pessoas sentadas e capacidade total estimada de 15 a 20 pessoas.
+- A cerimônia será em dia útil, durante o horário comercial. O site pede que convidados não se desloquem sem confirmação prévia dos noivos.
+- A possibilidade de transmissão ao vivo pelo Instagram @cartoriobrunquintiliano está sendo consultada com o cartório; ainda não está confirmada.
